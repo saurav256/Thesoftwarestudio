@@ -23,12 +23,12 @@ export default function About() {
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
           >
-            <span className="text-violet-600 font-semibold text-sm uppercase tracking-widest">Who We Are</span>
+            <span className="text-blue-600 font-semibold text-sm uppercase tracking-widest">Who We Are</span>
             <h2 className="text-4xl md:text-5xl font-extrabold text-slate-900 mt-2 mb-6">
-              About <span className="text-violet-600">Pixel Studio</span>
+              About <span className="text-blue-600">TheSoftwareStudio</span>
             </h2>
             <p className="text-slate-500 text-lg leading-relaxed mb-4">
-              Pixel Studio is a freelance creative studio helping businesses and students bring their ideas to life through design, development, and content.
+              TheSoftwareStudio is a freelance creative studio helping businesses and students bring their ideas to life through design, development, and content.
             </p>
             <p className="text-slate-500 text-lg leading-relaxed">
               We believe great digital work should be accessible to everyone — from startups to students. That's why we offer flexible pricing and personalized service for every project.
@@ -50,7 +50,7 @@ export default function About() {
               { number: "5★", label: "Average Rating" },
             ].map((stat) => (
               <div key={stat.label} className="bg-slate-50 rounded-2xl p-6 text-center border border-slate-100">
-                <p className="text-4xl font-extrabold text-violet-600">{stat.number}</p>
+                <p className="text-4xl font-extrabold text-blue-600">{stat.number}</p>
                 <p className="text-sm text-slate-500 mt-2 font-medium">{stat.label}</p>
               </div>
             ))}
@@ -76,9 +76,9 @@ export default function About() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: index * 0.1 }}
-              className="p-6 rounded-2xl border border-slate-100 hover:border-violet-200 hover:shadow-lg transition-all duration-300 text-center"
+              className="p-6 rounded-2xl border border-slate-100 hover:border-blue-200 hover:shadow-lg transition-all duration-300 text-center"
             >
-              <div className="w-12 h-12 rounded-xl bg-violet-50 text-violet-600 flex items-center justify-center mx-auto mb-4">
+              <div className="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mx-auto mb-4">
                 {value.icon}
               </div>
               <h4 className="font-bold text-slate-900 mb-2">{value.title}</h4>

@@ -37,9 +37,9 @@ export default function ContactForm() {
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
         >
-          <span className="text-violet-600 font-semibold text-sm uppercase tracking-widest">Get In Touch</span>
+          <span className="text-blue-600 font-semibold text-sm uppercase tracking-widest">Get In Touch</span>
           <h2 className="text-4xl md:text-5xl font-extrabold text-slate-900 mt-2 mb-6">
-            Let's Work <span className="text-violet-600">Together</span>
+            Let's Work <span className="text-blue-600">Together</span>
           </h2>
           <p className="text-slate-500 text-lg leading-relaxed mb-8">
             Have a project in mind? Whether it's a website, design, content, or a college project — we're here to help. Fill out the form and we'll get back to you within 24 hours.
@@ -51,7 +51,7 @@ export default function ContactForm() {
               { icon: <MessageSquare size={18} />, text: "Response within 24 hours" },
             ].map((item, i) => (
               <div key={i} className="flex items-center gap-3 text-slate-600">
-                <div className="w-9 h-9 rounded-lg bg-violet-50 text-violet-600 flex items-center justify-center">
+                <div className="w-9 h-9 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center">
                   {item.icon}
                 </div>
                 <span className="text-sm font-medium">{item.text}</span>
@@ -70,7 +70,7 @@ export default function ContactForm() {
         >
           {submitted ? (
             <div className="flex flex-col items-center justify-center py-12 text-center">
-              <CheckCircle size={56} className="text-violet-600 mb-4" />
+              <CheckCircle size={56} className="text-blue-600 mb-4" />
               <h3 className="text-2xl font-bold text-slate-900 mb-2">Message Sent!</h3>
               <p className="text-slate-500">Thanks for reaching out. We'll get back to you within 24 hours.</p>
             </div>
@@ -90,7 +90,7 @@ export default function ContactForm() {
                   name="name"
                   required
                   placeholder="John Doe"
-                  className="w-full px-4 py-3 rounded-lg border border-slate-200 focus:border-violet-400 focus:ring-2 focus:ring-violet-100 outline-none transition-all text-slate-800 text-sm bg-white"
+                  className="w-full px-4 py-3 rounded-lg border border-slate-200 focus:border-blue-400 focus:ring-2 focus:ring-blue-100 outline-none transition-all text-slate-800 text-sm bg-white"
                 />
               </div>
 
@@ -104,7 +104,7 @@ export default function ContactForm() {
                   name="email"
                   required
                   placeholder="john@example.com"
-                  className="w-full px-4 py-3 rounded-lg border border-slate-200 focus:border-violet-400 focus:ring-2 focus:ring-violet-100 outline-none transition-all text-slate-800 text-sm bg-white"
+                  className="w-full px-4 py-3 rounded-lg border border-slate-200 focus:border-blue-400 focus:ring-2 focus:ring-blue-100 outline-none transition-all text-slate-800 text-sm bg-white"
                 />
               </div>
 
@@ -115,7 +115,7 @@ export default function ContactForm() {
                 </label>
                 <select
                   name="service"
-                  className="w-full px-4 py-3 rounded-lg border border-slate-200 focus:border-violet-400 focus:ring-2 focus:ring-violet-100 outline-none transition-all text-slate-800 text-sm bg-white"
+                  className="w-full px-4 py-3 rounded-lg border border-slate-200 focus:border-blue-400 focus:ring-2 focus:ring-blue-100 outline-none transition-all text-slate-800 text-sm bg-white"
                 >
                   <option value="">Select a service...</option>
                   <option value="Web Design">Web Design</option>
@@ -138,14 +138,14 @@ export default function ContactForm() {
                   required
                   rows={4}
                   placeholder="Tell us about your project..."
-                  className="w-full px-4 py-3 rounded-lg border border-slate-200 focus:border-violet-400 focus:ring-2 focus:ring-violet-100 outline-none transition-all text-slate-800 text-sm bg-white resize-none"
+                  className="w-full px-4 py-3 rounded-lg border border-slate-200 focus:border-blue-400 focus:ring-2 focus:ring-blue-100 outline-none transition-all text-slate-800 text-sm bg-white resize-none"
                 />
               </div>
 
               <button
                 type="submit"
                 disabled={loading}
-                className="flex items-center justify-center gap-2 bg-violet-600 hover:bg-violet-700 disabled:bg-violet-400 text-white font-semibold px-7 py-3.5 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg"
+                className="flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 disabled:bg-blue-400 text-white font-semibold px-7 py-3.5 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg"
               >
                 {loading ? "Sending..." : <>Send Message <Send size={16} /></>}
               </button>

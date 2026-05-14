@@ -9,7 +9,7 @@ const projects = [
     category: "Web Development",
     description: "Full-stack online store with cart, payments, and admin dashboard.",
     tech: ["Next.js", "Tailwind", "MongoDB"],
-    color: "from-violet-500 to-indigo-500",
+    color: "from-blue-500 to-indigo-500",
   },
   {
     title: "Brand Identity",
@@ -44,7 +44,7 @@ const projects = [
     category: "Web Development",
     description: "Mobile app with real-time chat, posts, likes, and notifications.",
     tech: ["React Native", "Firebase"],
-    color: "from-purple-500 to-violet-500",
+    color: "from-blue-500 to-cyan-500",
   },
 ];
 
@@ -60,7 +60,7 @@ export default function Portfolio() {
           transition={{ duration: 0.5 }}
           className="text-center mb-16"
         >
-          <span className="text-violet-600 font-semibold text-sm uppercase tracking-widest">Our Work</span>
+          <span className="text-blue-600 font-semibold text-sm uppercase tracking-widest">Our Work</span>
           <h2 className="text-4xl md:text-5xl font-extrabold text-slate-900 mt-2">Portfolio</h2>
           <p className="text-slate-500 mt-4 max-w-xl mx-auto text-lg">
             A selection of projects we're proud of.
@@ -75,7 +75,7 @@ export default function Portfolio() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: index * 0.1 }}
-              className="group rounded-2xl border border-slate-100 overflow-hidden hover:shadow-xl hover:shadow-violet-50 transition-all duration-300"
+              className="group rounded-2xl border border-slate-100 overflow-hidden hover:shadow-xl hover:shadow-blue-50 transition-all duration-300"
             >
               {/* Colored Top */}
               <div className={`h-40 bg-gradient-to-br ${project.color} flex items-center justify-center`}>
@@ -86,7 +86,7 @@ export default function Portfolio() {
 
               {/* Content */}
               <div className="p-6">
-                <span className="text-xs font-semibold text-violet-500 bg-violet-50 px-3 py-1 rounded-full">
+                <span className="text-xs font-semibold text-blue-500 bg-blue-50 px-3 py-1 rounded-full">
                   {project.category}
                 </span>
                 <h3 className="text-lg font-bold text-slate-900 mt-3 mb-2">{project.title}</h3>

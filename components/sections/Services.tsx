@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Palette, Code, PenTool, FileText, Search, Sparkles, GraduationCap } from "lucide-react";
+import TechMarquee from "@/components/sections/TechMarquee";
 
 const services = [
   {
@@ -74,7 +75,7 @@ export default function Services() {
             transition={{ duration: 0.5 }}
             className="text-center mb-16"
           >
-            <span className="text-violet-600 font-semibold text-sm uppercase tracking-widest">What We Offer</span>
+            <span className="text-blue-600 font-semibold text-sm uppercase tracking-widest">What We Offer</span>
             <h2 className="text-4xl md:text-5xl font-extrabold text-slate-900 mt-2">Our Services</h2>
             <p className="text-slate-500 mt-4 max-w-xl mx-auto text-lg">
               Everything your business needs to grow online — under one roof.
@@ -90,9 +91,9 @@ export default function Services() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: index * 0.1 }}
-                className="group p-8 rounded-2xl border border-slate-100 hover:border-violet-200 hover:shadow-xl hover:shadow-violet-50 transition-all duration-300 cursor-pointer"
+                className="group p-8 rounded-2xl border border-slate-100 hover:border-blue-200 hover:shadow-xl hover:shadow-blue-50 transition-all duration-300 cursor-pointer"
               >
-                <div className="w-14 h-14 rounded-xl bg-violet-50 group-hover:bg-violet-100 text-violet-600 flex items-center justify-center mb-5 transition-colors duration-300">
+                <div className="w-14 h-14 rounded-xl bg-blue-50 group-hover:bg-blue-100 text-blue-600 flex items-center justify-center mb-5 transition-colors duration-300">
                   {service.icon}
                 </div>
                 <h3 className="text-xl font-bold text-slate-900 mb-2">{service.title}</h3>
@@ -103,8 +104,10 @@ export default function Services() {
         </div>
       </section>
 
+      <TechMarquee />
+
       {/* College Projects Section */}
-      <section className="py-24 bg-gradient-to-br from-slate-50 to-violet-50 px-6">
+      <section className="py-24 bg-gradient-to-br from-slate-50 to-blue-50 px-6">
         <div className="max-w-6xl mx-auto">
 
           {/* Heading */}
@@ -115,9 +118,9 @@ export default function Services() {
             transition={{ duration: 0.5 }}
             className="text-center mb-16"
           >
-            <span className="text-violet-600 font-semibold text-sm uppercase tracking-widest">Academic Work</span>
+            <span className="text-blue-600 font-semibold text-sm uppercase tracking-widest">Academic Work</span>
             <h2 className="text-4xl md:text-5xl font-extrabold text-slate-900 mt-2 flex items-center justify-center gap-3">
-              <GraduationCap className="text-violet-600" size={40} />
+              <GraduationCap className="text-blue-600" size={40} />
               College Projects
             </h2>
             <p className="text-slate-500 mt-4 max-w-xl mx-auto text-lg">
@@ -134,9 +137,9 @@ export default function Services() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: index * 0.1 }}
-                className="group p-8 rounded-2xl bg-white border border-slate-100 hover:border-violet-200 hover:shadow-xl hover:shadow-violet-50 transition-all duration-300"
+                className="group p-8 rounded-2xl bg-white border border-slate-100 hover:border-blue-200 hover:shadow-xl hover:shadow-blue-50 transition-all duration-300"
               >
-                <span className="text-xs font-semibold text-violet-500 bg-violet-50 px-3 py-1 rounded-full">
+                <span className="text-xs font-semibold text-blue-500 bg-blue-50 px-3 py-1 rounded-full">
                   {project.tech}
                 </span>
                 <h3 className="text-xl font-bold text-slate-900 mt-4 mb-2">{project.title}</h3>
