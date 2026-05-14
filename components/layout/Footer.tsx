@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 const socials = [
   {
@@ -42,13 +43,9 @@ export default function Footer() {
 
         {/* Brand */}
         <div>
-          <div className="flex items-center gap-1 mb-4">
-            <span className="text-2xl font-bold" style={{ color: "#4285F4" }}>T</span>
-            <span className="text-2xl font-bold" style={{ color: "#EA4335" }}>h</span>
-            <span className="text-2xl font-bold" style={{ color: "#FBBC05" }}>e</span>
-            <span className="text-2xl font-bold" style={{ color: "#34A853" }}>S</span>
-            <span className="text-2xl font-bold text-gray-800">oftware</span>
-            <span className="text-2xl font-bold text-gray-800 ml-1">Studio</span>
+          <div className="flex items-center gap-2 mb-4">
+            <Image src="/logo.png" alt="TheSoftwareStudio" width={44} height={44} className="object-contain" />
+            <span className="text-xl font-bold text-gray-800">TheSoftwareStudio</span>
           </div>
           <p className="text-sm text-gray-500 leading-relaxed">
             Freelance studio offering design, development, and writing services that help your brand grow.

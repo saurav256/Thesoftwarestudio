@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import Image from "next/image";
 import { Menu, X } from "lucide-react";
 
 const navLinks = [
@@ -30,13 +31,9 @@ export default function Navbar() {
       <nav className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
 
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-1">
-          <span className="text-2xl font-bold" style={{ color: "#4285F4" }}>T</span>
-          <span className="text-2xl font-bold" style={{ color: "#EA4335" }}>h</span>
-          <span className="text-2xl font-bold" style={{ color: "#FBBC05" }}>e</span>
-          <span className="text-2xl font-bold" style={{ color: "#34A853" }}>S</span>
-          <span className="text-2xl font-bold text-gray-800">oftware</span>
-          <span className="text-2xl font-bold text-gray-800 ml-1">Studio</span>
+        <Link href="/" className="flex items-center gap-2">
+          <Image src="/logo.png" alt="TheSoftwareStudio" width={44} height={44} className="object-contain" />
+          <span className="text-xl font-bold text-gray-800">TheSoftwareStudio</span>
         </Link>
 
         {/* Desktop Links */}
