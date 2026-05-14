@@ -80,7 +80,7 @@ export default function Footer() {
       </div>
 
       <div className="max-w-7xl mx-auto mt-12 pt-8 border-t border-gray-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-400">
-        <p>© 2025 TheSoftwareStudio. All rights reserved.</p>
+        <p>© 2026 TheSoftwareStudio. All rights reserved.</p>
         {/* <p>Built with ❤️ using Next.js & Tailwind CSS</p> */}
       </div>
     </footer>
